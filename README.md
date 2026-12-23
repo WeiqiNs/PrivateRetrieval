@@ -38,8 +38,9 @@ agree. Only `privret embed` needs the `embed` extra (torch, sentence-transformer
 | Score and rank | server | `privret search --threads N` |
 | Plaintext reference, quality | anyone with the vectors | `privret plain`, `evaluate` |
 
-Qwen3-Embedding is trained for Matryoshka truncation, so a renormalized 64–256 dimension slice still ranks well. The file headers carry the largest squared document and query norms, so the server
-bounds every score by Cauchy–Schwarz to size its discrete-log table.
+Qwen3-Embedding is trained for Matryoshka truncation, so a renormalized 64–256 dimension slice still ranks well. The
+file headers carry the largest squared document and query norms, so the server bounds every score by Cauchy–Schwarz to
+size its discrete-log table.
 
 ## What the server learns
 
